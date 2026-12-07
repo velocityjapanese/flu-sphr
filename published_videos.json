@@ -516,5 +516,42 @@
       }
     ],
     "timestamp": "2026-12-06T18:43:53.570097+00:00"
+  },
+  {
+    "video_file": "FluteSpheric_15min_20261207_233844.mp4",
+    "youtube_id": "Pjpu6Uh0ULM",
+    "youtube_url": "https://youtu.be/Pjpu6Uh0ULM",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Flute & Piano | Valse beneath the Quiet Dawn · Original Cinematic Flute",
+    "piece_title": "Valse beneath the Quiet Dawn",
+    "seed": 776656082,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:56",
+        "title": "II. Return"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Tide"
+      },
+      {
+        "time": "07:50",
+        "title": "IV. Horizon"
+      },
+      {
+        "time": "10:35",
+        "title": "V. Drift"
+      },
+      {
+        "time": "12:35",
+        "title": "VI. Cascade"
+      }
+    ],
+    "timestamp": "2026-12-07T23:55:57.636888+00:00"
   }
 ]
