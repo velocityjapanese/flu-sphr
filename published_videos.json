@@ -590,5 +590,42 @@
       }
     ],
     "timestamp": "2026-12-08T22:04:33.131282+00:00"
+  },
+  {
+    "video_file": "FluteSpheric_15min_20261210_003746.mp4",
+    "youtube_id": "m4dLktiuzBc",
+    "youtube_url": "https://youtu.be/m4dLktiuzBc",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Flute & Piano | Aubade upon the Distant Shore · Original Cinematic Flute",
+    "piece_title": "Aubade upon the Distant Shore",
+    "seed": 2092820285,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Embers"
+      },
+      {
+        "time": "02:44",
+        "title": "II. Ascent"
+      },
+      {
+        "time": "05:24",
+        "title": "III. Drift"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Return"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Tide"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Horizon"
+      }
+    ],
+    "timestamp": "2026-12-10T00:55:05.065582+00:00"
   }
 ]
