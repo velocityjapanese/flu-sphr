@@ -849,5 +849,42 @@
       }
     ],
     "timestamp": "2026-12-16T04:53:46.713462+00:00"
+  },
+  {
+    "video_file": "FluteSpheric_15min_20261216_194805.mp4",
+    "youtube_id": "C7Kl07ksXas",
+    "youtube_url": "https://youtu.be/C7Kl07ksXas",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Flute & Piano | Idyll for the Quiet Dawn · Original Cinematic Flute Music",
+    "piece_title": "Idyll for the Quiet Dawn",
+    "seed": 759489894,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Snowfall"
+      },
+      {
+        "time": "02:51",
+        "title": "II. Radiance"
+      },
+      {
+        "time": "05:38",
+        "title": "III. Stillness"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Horizon"
+      },
+      {
+        "time": "10:54",
+        "title": "V. Embers"
+      },
+      {
+        "time": "12:55",
+        "title": "VI. Cascade"
+      }
+    ],
+    "timestamp": "2026-12-16T20:00:54.294472+00:00"
   }
 ]
