@@ -1071,5 +1071,42 @@
       }
     ],
     "timestamp": "2026-12-21T19:58:00.854646+00:00"
+  },
+  {
+    "video_file": "FluteSpheric_15min_20261222_172506.mp4",
+    "youtube_id": "IZt5N3NhwGg",
+    "youtube_url": "https://youtu.be/IZt5N3NhwGg",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Flute & Piano | Romanza upon the Paper Lanterns",
+    "piece_title": "Romanza upon the Paper Lanterns",
+    "seed": 2048172399,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Awakening"
+      },
+      {
+        "time": "02:55",
+        "title": "II. Horizon"
+      },
+      {
+        "time": "05:33",
+        "title": "III. Ascent"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Cascade"
+      },
+      {
+        "time": "10:45",
+        "title": "V. Stillness"
+      },
+      {
+        "time": "12:54",
+        "title": "VI. Radiance"
+      }
+    ],
+    "timestamp": "2026-12-22T17:37:27.871469+00:00"
   }
 ]
